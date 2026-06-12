@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Platform with Comments</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1>BlogSpace</h1>
+      <div>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('create')">Create Post</button>
+        <button onclick="showPage('login')">Login</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Blog Platform with Comments</h2>
+    <p>Create, edit, delete blog posts and interact through comments.</p>
+  </section>
+
+  <main>
+    <section id="login" class="page">
+      <div class="box">
+        <h2>User Login</h2>
+        <input id="username" placeholder="Enter username" />
+        <input id="password" type="password" placeholder="Enter password" />
+        <button onclick="login()">Login</button>
+        <p id="loginStatus">Demo: use any username and password</p>
+      </div>
+    </section>
+
+    <section id="create" class="page">
+      <div class="box">
+        <h2>Create Blog Post</h2>
+        <input id="postTitle" placeholder="Post title" />
+        <textarea id="postContent" placeholder="Write your blog content"></textarea>
+        <button onclick="createPost()">Publish Post</button>
+      </div>
+    </section>
+
+    <section id="home" class="page active">
+      <h2>All Blog Posts</h2>
+      <div id="postsContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BlogSpace | Blog Platform Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
